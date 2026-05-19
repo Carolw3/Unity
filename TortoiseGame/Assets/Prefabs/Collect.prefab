@@ -182,6 +182,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
   _points: 1
+  _powerSprite: {fileID: 3196909713106945257, guid: 928fcb9630863c347b13fb3f27a9838e, type: 3}
 --- !u!58 &2640662179016549860
 CircleCollider2D:
   m_ObjectHideFlags: 0

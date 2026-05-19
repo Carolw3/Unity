@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class BasicMove : MonoBehaviour
 {
     Rigidbody2D body;
-    [SerializeField] float velocity = 2f;
+    public float velocity = 4f; // Lo ponemos como public para poder aumentar la velocity cada vez que conseguimos una setita
     [SerializeField] float jumpForce = 7f;
     bool _jumpRequested;
     InputSystem_Actions _playerInput;
@@ -55,5 +55,7 @@ public class BasicMove : MonoBehaviour
             body.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
             _jumpRequested = false;
         }
+        if (velocity >= 22f)
+            jumpForce = 12f;
     }
 }

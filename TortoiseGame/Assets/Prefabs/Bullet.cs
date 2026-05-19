@@ -16,7 +16,7 @@ public class Bullet : MonoBehaviour
     {
         if (collision.gameObject.tag == "Player")
         {
-            collision.gameObject.SetActive(false);
+            collision.gameObject.GetComponent<PlayerHealth>()?.TakeDamage();
             Destroy(gameObject);
         }
     }
